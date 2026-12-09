@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f5ff">
+  <title>QCARE — Every Voice Matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" id="brandHome" aria-label="QCARE home">
+        <span class="brand-mark">q</span>
+        <span class="brand-name">QCARE<span class="brand-dot">.</span><small>EVERY VOICE MATTERS</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="role-indicator" id="roleIndicator">Қонақ</span>
+        <button class="language-toggle" id="languageToggle" type="button">ҚАЗ / РУС</button>
+        <button class="icon-button" id="changeRole" type="button" title="Рөлді өзгерту" aria-label="Рөлді өзгерту">↗</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="screen active" id="welcomeScreen">
+        <div class="welcome-layout">
+          <div class="welcome-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="welcomeEyebrow">ҚОЛДАУ. ТҮСІНІСТІК. ДАМУ.</span></div>
+            <h1 data-i18n="welcomeTitle">Әр баланың<br><span>дауысы маңызды.</span></h1>
+            <p class="welcome-description" data-i18n="welcomeText">QCARE — баланың өзін білдіруіне, үйренуіне және күнделікті өмірде сенімді сезінуіне көмектесетін жылы цифрлық орта.</p>
+            <div class="welcome-note"><span>✦</span><span data-i18n="welcomeNote">Өз қарқыныңмен. Өз жолыңмен.</span></div>
+          </div>
+          <div class="role-card">
+            <div class="role-card-heading">
+              <span class="section-kicker" data-i18n="chooseRole">БАСТАУ</span>
+              <h2 data-i18n="whoAreYou">Сіз кімсіз?</h2>
+              <p data-i18n="roleHint">Өзіңізге сәйкес кабинетті таңдаңыз.</p>
+            </div>
+            <button class="role-option" data-role="child" type="button">
+              <span class="role-icon child-icon">☀</span>
+              <span class="role-option-text"><strong data-i18n="childRole">Бала</strong><small data-i18n="childRoleHint">Менің жеке кеңістігім</small></span>
+              <span class="role-arrow">↗</span>
+            </button>
+            <button class="role-option" data-role="parent" type="button">
+              <span class="role-icon parent-icon">♡</span>
+              <span class="role-option-text"><strong data-i18n="parentRole">Ата-ана</strong><small data-i18n="parentRoleHint">Баланың дамуын бақылау</small></span>
+              <span class="role-arrow">↗</span>
+            </button>
+            <button class="role-option" data-role="teacher" type="button">
+              <span class="role-icon teacher-icon">✎</span>
+              <span class="role-option-text"><strong data-i18n="teacherRole">Мұғалім</strong><small data-i18n="teacherRoleHint">Оқу мен қолдауды ұйымдастыру</small></span>
+              <span class="role-arrow">↗</span>
+            </button>
+            <p class="privacy-note">🔒 <span data-i18n="privacyNote">Бұл демо-нұсқада ақпарат осы құрылғыда сақталады.</span></p>
+          </div>
+        </div>
+        <div class="welcome-footer"><span>QCARE © 2026</span><span data-i18n="footerTag">Әр дауыс естілуге лайық.</span></div>
+      </section>
+
+      <section class="screen" id="appScreen">
+        <aside class="sidebar" id="sidebar">
+          <div class="sidebar-profile">
+            <div class="avatar" id="profileAvatar">Q</div>
+            <div><strong id="profileName">QCARE</strong><small id="profileCaption">Жеке кабинет</small></div>
+          </div>
+          <nav class="side-nav" id="sideNav"></nav>
+          <div class="sidebar-bottom">
+            <div class="sidebar-tip"><span>✦</span><p data-i18n="sidebarTip">Кішкентай қадамдар да — үлкен жетістік.</p></div>
+            <button class="nav-link" id="sidebarRoleChange" type="button"><span>↗</span><span data-i18n="switchRole">Рөлді ауыстыру</span></button>
+          </div>
+        </aside>
+
+        <section class="workspace">
+          <div class="mobile-nav-row">
+            <button class="mobile-menu-button" id="mobileMenu" type="button">☰ <span data-i18n="menu">Мәзір</span></button>
+            <span class="mobile-brand">QCARE<span>.</span></span>
+          </div>
+          <div class="page-content" id="pageContent"></div>
+          <footer class="app-footer">QCARE <span>·</span> Every voice matters</footer>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
